@@ -1,6 +1,6 @@
 --- 
-title: "YOUR TITLE HERE"
-author: "YOUR NAME HERE"
+title: "3dgs Guide"
+author: "Averyl Shifflett"
 date: "`r Sys.Date()`"
 site: bookdown::bookdown_site
 ---
